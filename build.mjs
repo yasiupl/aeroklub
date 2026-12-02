@@ -152,22 +152,11 @@ const socialLinks = () => `<ul class="social">${SOCIAL.map((s) => `<li><a href="
 
 // Invitation to contribute, on every wiki page. It is part of the template, not of the Markdown:
 // the rules in CLAUDE.md allow no call to action in the text of a wiki page.
-// The form only opens the GitHub "new issue" form with the text already written (GET, title and body).
-// It works without JavaScript, sends no request to GitHub before the click and sets no cookies.
-const ISSUES_URL = 'https://github.com/yasiupl/aeroklub/issues/new';
 const MAIL = 'aviava@14-200.pl';
-function odezwa(p) {
-  const context = `\n\n---\nDotyczy strony: ${p.title} (${SITE_URL}${p.url})\nPlik: wiki/${p.rel}`;
+function odezwa() {
   return `<section class="odezwa">
 <h2>Wiesz więcej? Widzisz nieścisłość?</h2>
-<p>Ta baza wiedzy powstaje z publicznych źródeł i rozmów z ludźmi. Jeśli znasz fakt, dokument albo zdjęcie, których tu brakuje — albo widzisz błąd — napisz na <a href="mailto:${MAIL}">${MAIL}</a> albo zgłoś poprawkę na GitHubie.</p>
-<details class="zglos"><summary>Zgłoś poprawkę na GitHubie</summary>
-<form action="${ISSUES_URL}" method="get" target="_blank" rel="noopener">
-<p><label for="zg-temat">Temat</label><input id="zg-temat" name="title" type="text" required maxlength="120" placeholder="Czego brakuje albo co się nie zgadza"></p>
-<p><label for="zg-opis">Opis</label><textarea id="zg-opis" name="body" rows="8">${esc(context)}</textarea></p>
-<p><button type="submit" class="btn-feed">Otwórz zgłoszenie na GitHubie</button></p>
-<p class="meta">Przycisk otwiera formularz zgłoszenia na GitHubie z wpisaną treścią. Ta strona niczego nie wysyła. Do złożenia zgłoszenia potrzebne jest konto GitHub.</p>
-</form></details>
+<p>Ta baza wiedzy powstaje z publicznych źródeł i rozmów z ludźmi. Jeśli znasz fakt, dokument albo zdjęcie, których tu brakuje — albo widzisz błąd — napisz na <a href="mailto:${MAIL}">${MAIL}</a>.</p>
 </section>`;
 }
 
@@ -256,7 +245,7 @@ function render(p) {
       .map((b) => `<li><a href="${b.url}">${esc(b.title)}</a></li>`)
       .join('')}</ul></section>`;
   }
-  html += odezwa(p);
+  html += odezwa();
   if (p.slug !== 'index') html = `<p class="crumb"><a href="${WIKI_URL}/">Baza wiedzy</a></p>\n` + html;
   if (p.slug !== 'index') html = html.replace('</h1>', `</h1>\n<p class="meta">${info.join(' · ')} · <a href="https://github.com/yasiupl/aeroklub/blob/main/wiki/${p.rel}">źródło strony</a></p>`);
   p.description = describe(p);

@@ -196,6 +196,12 @@ footer p{margin:0}
   .bar .name{font-size:18px}
 }
 
+/* Wiki: invitation to contribute, on every page (build.mjs) */
+.odezwa{margin:32px 0 0;padding:16px;border:1px solid var(--line);border-top:4px solid var(--field);border-radius:4px;background:var(--soft);font-size:14px}
+.odezwa h2{font-size:18px;line-height:24px;margin:0 0 8px;padding:0;border:0}
+.odezwa p{margin:0}
+:root[data-theme="dark"] .odezwa{border-top-color:var(--rim)}
+
 /* Map */
 .map{height:min(70vh,560px);min-height:360px;border:1px solid var(--line);border-radius:4px;margin:16px 0}
 .leaflet-popup-content{font:14px/1.45 var(--sans)}
@@ -213,4 +219,10 @@ td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
   .hero-pic,.hero-pic img{height:auto}
   .hero-media::after{background:linear-gradient(180deg,transparent 0%,transparent 82%,var(--field) 100%)}
   .hero-photo .patch{width:min(12rem,52vw);left:50%;top:37.5vw}
+  /* The photo and the patch are above the text and fill the width, so the name, the slogan
+     and the buttons are centred under them. On the desktop the text stands next to the photo
+     and keeps its left edge. */
+  .hero-photo .hero-in{text-align:center}
+  .hero-photo .lead{margin-left:auto;margin-right:auto}
+  .hero-photo .btns{justify-content:center}
 }

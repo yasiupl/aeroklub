@@ -150,6 +150,16 @@ const socialIcons = () => SOCIAL.map((s) => `<a class="social-icon" href="${s.ur
 // Pages: icon and text. Placeholder {{social}} in site/*.html.
 const socialLinks = () => `<ul class="social">${SOCIAL.map((s) => `<li><a href="${s.url}" rel="noopener" target="_blank">${socialSvg(s, 22)}<span>${s.label}</span></a></li>`).join('')}</ul>`;
 
+// Invitation to contribute, on every wiki page. It is part of the template, not of the Markdown:
+// the rules in CLAUDE.md allow no call to action in the text of a wiki page.
+const MAIL = 'aviava@14-200.pl';
+function odezwa() {
+  return `<section class="odezwa">
+<h2>Wiesz więcej? Widzisz nieścisłość?</h2>
+<p>Ta baza wiedzy powstaje z publicznych źródeł i rozmów z ludźmi. Jeśli znasz fakt, dokument albo zdjęcie, których tu brakuje — albo widzisz błąd — napisz na <a href="mailto:${MAIL}">${MAIL}</a>.</p>
+</section>`;
+}
+
 const sitemap = []; // pages for sitemap.xml and llms.txt: { url, updated }
 const NAV = [
   ['/', 'Start'],
@@ -235,6 +245,7 @@ function render(p) {
       .map((b) => `<li><a href="${b.url}">${esc(b.title)}</a></li>`)
       .join('')}</ul></section>`;
   }
+  html += odezwa();
   if (p.slug !== 'index') html = `<p class="crumb"><a href="${WIKI_URL}/">Baza wiedzy</a></p>\n` + html;
   if (p.slug !== 'index') html = html.replace('</h1>', `</h1>\n<p class="meta">${info.join(' · ')} · <a href="https://github.com/yasiupl/aeroklub/blob/main/wiki/${p.rel}">źródło strony</a></p>`);
   p.description = describe(p);
@@ -267,7 +278,7 @@ const paleta = swatchRow('light', 'Wersja jasna') + swatchRow('dark', 'Wersja ci
 out('/aktualnosci/', layout({
   title: 'Aktualności', url: '/aktualnosci/', page: true,
   description: 'Aktualności Aviava: bieżące informacje o grupie lotniczej z regionu Iławy.',
-  content: fs.readFileSync(path.join(SITE, 'aktualnosci.html'), 'utf8'),
+  content: withLogos(fs.readFileSync(path.join(SITE, 'aktualnosci.html'), 'utf8')),
   tail: '<script src="/aktualnosci.js" defer></script>\n',
 }));
 out('/kontakt/', layout({

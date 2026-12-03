@@ -1,8 +1,8 @@
 ---
 title: "Szkolenie szybowcowe: pytania i odpowiedzi"
 type: temat
-updated: 2026-11-16
-sources: [eurlex-part-sfcl, eurlex-part-med, awm-cennik-szybowce-2026, awm-cennik-statutowe-2026, awm-szkolenie-szybowcowe, bga-puchacz-data-sheet, easa-tcds-puchacz, wikipedia-szybowiec]
+updated: 2026-12-03
+sources: [eurlex-part-sfcl, eurlex-part-med, awm-cennik-szybowce-2026, awm-cennik-statutowe-2026, awm-szkolenie-szybowcowe, bga-puchacz-data-sheet, easa-tcds-puchacz, wikipedia-szybowiec, ulc-lekarze-orzecznicy]
 ---
 
 # Szkolenie szybowcowe: pytania i odpowiedzi
@@ -15,14 +15,19 @@ Fakty o szkoleniu do licencji pilota szybowcowego (SPL) w Polsce: wymagania, cza
 
 - Lot samodzielny: uczeń-pilot musi mieć ukończone 14 lat[^sfcl].
 - Licencja SPL: wnioskodawca musi mieć ukończone 16 lat[^sfcl].
-- Uczeń-pilot leci samodzielnie tylko z upoważnienia instruktora FI(S) i pod jego nadzorem[^sfcl].
+- Uczeń-pilot leci samodzielnie tylko z upoważnienia instruktora szybowcowego szkolenia praktycznego (FI(S)) i pod jego nadzorem[^sfcl].
 
 ### Zdrowie
 
-- Do lotu samodzielnego uczeń-pilot potrzebuje orzeczenia lotniczo-lekarskiego[^med].
-- Dla licencji SPL wystarcza orzeczenie na potrzeby LAPL. Orzeczenie 2. klasy jest potrzebne do zarobkowych operacji na szybowcach[^med].
-- Orzeczenie LAPL wydaje centrum medycyny lotniczej (AeMC) albo lekarz orzecznik medycyny lotniczej (AME)[^med].
-- Ważność orzeczenia LAPL: 60 miesięcy do 40. roku życia, potem 24 miesiące. Orzeczenie wydane przed 40. rokiem życia traci ważność po ukończeniu 42 lat[^med].
+- Do lotu samodzielnego uczeń-pilot potrzebuje orzeczenia lotniczo-lekarskiego: dokumentu od lekarza, który potwierdza, że stan zdrowia pozwala latać[^med].
+- Dla licencji SPL wystarcza orzeczenie na potrzeby licencji pilota lekkich statków powietrznych (LAPL). Orzeczenie 2. klasy jest potrzebne do zarobkowych operacji na szybowcach[^med].
+- Orzeczenie na potrzeby LAPL wydaje centrum medycyny lotniczej (AeMC) albo lekarz orzecznik medycyny lotniczej (AME)[^med].
+- Ważność orzeczenia na potrzeby LAPL: 60 miesięcy do 40. roku życia, potem 24 miesiące. Orzeczenie wydane przed 40. rokiem życia traci ważność po ukończeniu 42 lat[^med].
+
+#### Jak zdobyć orzeczenie lotniczo-lekarskie?
+
+- Badanie wykonuje lekarz orzecznik medycyny lotniczej (AME) albo centrum medycyny lotniczej (AeMC) z listy, którą prowadzi Urząd Lotnictwa Cywilnego (ULC)[^ulcame]. Kandydat sam wybiera lekarza z tej listy i umawia się na badanie.
+- Najbliżej regionu Iławy: lek. med. Jarosław Mierka w Elblągu i lek. med. Piotr Tomczyk (MK Medycyna) w Gdańsku[^ulcame].
 
 ### Masa i miejsce w kabinie
 
@@ -102,3 +107,4 @@ Zobacz: [[aeroklub-warminsko-mazurski]], [[lotnictwo-w-polsce]], [[biala-plama]]
 [^bga]: [[bga-puchacz-data-sheet]]
 [^tcds]: [[easa-tcds-puchacz]]
 [^wiki]: [[wikipedia-szybowiec]]
+[^ulcame]: [[ulc-lekarze-orzecznicy]]

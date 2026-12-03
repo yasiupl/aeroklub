@@ -1,6 +1,6 @@
 ---
 title: "Otwarte pytania"
-updated: 2026-11-16
+updated: 2026-12-03
 ---
 
 # Otwarte pytania
@@ -14,6 +14,8 @@ Luki w wiedzy, informacje do sprawdzenia i konflikty między źródłami.
 - Dokładniejsze położenie fundamentu [[flugwache-al19-ilawa]] w lesie na granicy Iławy oraz lata działania posterunku. Post na forum Strażnicy Czasu z 30 maja 2018 r. tego nie podaje.
 
 ## Do sprawdzenia (stan może się zmienić)
+
+- Dlaczego na szybowcu SZD-50-3 Puchacz lot samodzielny jest dozwolony tylko z przedniej kabiny ([[szkolenie-szybowcowe]]). Karta danych certyfikatu typu ([[easa-tcds-puchacz]]) podaje samo ograniczenie, bez przyczyny (waga i wyważenie, wzrost pilota, widoczność). Instrukcja użytkowania w locie (AFM) może mieć odpowiedź, ale dostępne kopie są skanami bez tekstu do przeszukania; wymaga odczytu stronicami albo OCR.
 
 - Status lądowiska [[ladowisko-stary-kamien]]. Strona dlapilota.pl przy odczycie 15 listopada 2026 r. nadal podaje adnotację z 26 lipca 2022 r. (koniec dzierżawy, możliwe wyłączenie). Wykaz ULC z 16 czerwca 2026 r. nadal nie zawiera wpisu o nazwie Prabuty ani Stary Kamień. Stan użytkowania wymaga potwierdzenia u zarządzającego.
 

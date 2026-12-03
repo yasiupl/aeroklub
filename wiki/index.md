@@ -88,6 +88,7 @@ Baza wiedzy o lotnictwie w Iławie, powiecie iławskim i regionie Jezioraka.
 - [[straznicyczasu-flugwache-al19|Strażnicy Czasu: Iława (Deutsch Eylau) – Flugwache AL 19]]
 - [[radio-olsztyn-ladowisko-szpital-2017|Radio Olsztyn: Iława ma całodobowe lotnisko dla helikopterów]]
 - [[trojmiasto-pss-2025|trojmiasto.pl: rozmowa z Tomaszem Siedlarem o Pomorskiej Szkole Szybowcowej]]
+- [[ulc-lekarze-orzecznicy|ULC: lekarze orzecznicy]]
 - [[ulc-wykaz-ladowisk-2026|ULC: Wykaz lądowisk cywilnych (25.02.2026)]]
 - [[ulc-wykaz-ladowisk-2026-06|ULC: Wykaz lądowisk cywilnych (16.06.2026)]]
 - [[ulc-zakladanie-ladowisk|ULC: Zakładanie lądowisk – wymagania dotyczące dokumentów]]
